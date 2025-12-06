@@ -1,0 +1,23 @@
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #4CAF50;
+    color: white;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+
+#resetBtn {
+    background: #ff4444;
+}
+
+#resetBtn:hover {
+    background: #cc0000;
+}
